@@ -16,6 +16,7 @@
 
 #include "AMDGPUTargetMachine.h"
 #include "AMDGPU.h"
+#include "AMDGPUAccessBounds.h"
 #include "AMDGPUAliasAnalysis.h"
 #include "AMDGPUAsmPrinter.h"
 #include "AMDGPUBarrierLatency.h"
